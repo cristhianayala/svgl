@@ -63,7 +63,7 @@
         rel="noopener noreferrer"
         class={cn(
           "cursor-pointer transition-colors",
-          "text-neutral-500 hover:text-black dark:text-neutral-400 dark:hover:text-white",
+          "text-neutral-400 hover:text-neutral-600 dark:text-neutral-400 dark:hover:text-white",
         )}
       >
         <PaletteIcon size={iconSize} strokeWidth={iconStroke} />
@@ -79,7 +79,7 @@
       src={getSvgImgUrl({ url: svgInfo.wordmark, isDark: true })}
       alt={svgInfo.title}
       title={svgInfo.title}
-      height="40"
+      height="10"
     />
     <img
       loading="lazy"
