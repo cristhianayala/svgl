@@ -22,8 +22,8 @@
 <button
   class={cn(
     "cursor-pointer transition-colors hover:animate-pulse",
-    "text-neutral-500 hover:text-red-700 dark:text-neutral-400 dark:hover:text-red-600",
-    isFavorite && "text-red-500",
+    "text-neutral-400 hover:text-green-600 dark:text-neutral-400 dark:hover:text-green-600",
+    isFavorite && "text-green-600",
   )}
   onclick={toggleFavorite}
   title={isFavorite
@@ -38,7 +38,7 @@
     strokeWidth={1.8}
     class={cn(
       isFavorite &&
-        "fill-red-500 text-red-600 dark:fill-red-600 dark:text-red-400",
+        "fill-green-600 text-green-600 dark:fill-green-600 dark:text-green-600",
     )}
   />
 </button>
